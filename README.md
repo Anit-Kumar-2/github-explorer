@@ -1,6 +1,6 @@
 # GitHub Explorer & Bookmark Hub
 
-**[Live Demo →](https://anit-kumar-16.github.io/github-explorer/)**
+**[Live Demo →](https://anit-kumar-2.github.io/github-explorer/)**
 
 A responsive React web app to search any GitHub developer, inspect their public repositories with live language filtering and sorting, bookmark profiles locally, and toggle between Light and Dark mode.
 
@@ -20,7 +20,7 @@ A responsive React web app to search any GitHub developer, inspect their public 
 
 ## Run Locally
 ```bash
-git clone [https://github.com/Anit-Kumar-16/github-explorer.git](https://github.com/Anit-Kumar-16/github-explorer.git)
+git clone [https://github.com/Anit-Kumar-2/github-explorer.git](https://github.com/Anit-Kumar-2/github-explorer.git)
 cd github-explorer
 npm install
 npm run dev
